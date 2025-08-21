@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	<title>Integrasi dengan google sheets</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+	<link href='https://unpkg.com/boxicons@2.1.2/css/boxicons.min.css' rel='stylesheet'>
+
+	<style>
+		.btn_ {
+			width: 35px;
+			height: 35px;
+			background-position: 50%;
+			border-radius: 0.75rem;
+		}
+
+		.btn_primary {
+			background-color: #0d6efd;
+			border: 0;
+		}
+
+		.btn_circle {
+			border-radius: 50% !important;
+			text-align: center !important;
+		}
+	</style>
+</head>
+<body>
